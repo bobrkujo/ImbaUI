@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Демонстрационный сайт - ImbaUI</title>
+  <link rel="stylesheet" href="imba.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">ImbaUI Demo</div>
+      <ul class="navbar-nav">
+        <li><a href="index.html" class="navbar-link">Главная</a></li>
+        <li><a href="components.html" class="navbar-link">Компоненты</a></li>
+        <li><a href="demo.html" class="navbar-link active">Демо</a></li>
+        <li><button class="theme-toggle" title="Переключить тему"><span class="theme-toggle-circle"></span></button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero container">
+    <h1 class="hero-title">Добро пожаловать в ImbaUI Demo</h1>
+    <p class="hero-subtitle">Полнофункциональный демонстрационный сайт, созданный исключительно на ImbaUI компонентах.</p>
+    <div class="hero-buttons">
+      <button class="btn btn-primary btn-lg">Начать работу</button>
+      <button class="btn btn-outline btn-lg">Узнать больше</button>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="container mb-4">
+    <h2 class="text-center">Почему ImbaUI?</h2>
+    <div class="grid grid-3">
+      <div class="card card-hover">
+        <div class="card-header">
+          <h3 class="card-title">Премиальный дизайн</h3>
+        </div>
+        <div class="card-body">
+          Каждый пиксель тщательно продуман. Дизайн вдохновлен лучшими практиками Apple и современными трендами.
+        </div>
+      </div>
+      <div class="card card-hover">
+        <div class="card-header">
+          <h3 class="card-title">Высокая производительность</h3>
+        </div>
+        <div class="card-body">
+          Zero JavaScript зависимостей. Только чистый CSS и ванильный JS. Максимальная скорость загрузки.
+        </div>
+      </div>
+      <div class="card card-hover">
+        <div class="card-header">
+          <h3 class="card-title">Полная кастомизация</h3>
+        </div>
+        <div class="card-body">
+          CSS переменные позволяют легко менять цвета, размеры и другие параметры под ваш бренд.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase Section -->
+  <section class="container mb-4">
+    <h2>Примеры компонентов</h2>
+    
+    <h3 class="mt-4 mb-2">Кнопки разных стилей</h3>
+    <div class="flex-center" style="gap: 1rem; flex-wrap: wrap;">
+      <button class="btn btn-primary">Primary</button>
+      <button class="btn btn-secondary">Secondary</button>
+      <button class="btn btn-accent">Accent</button>
+      <button class="btn btn-outline">Outline</button>
+      <button class="btn btn-ghost">Ghost</button>
+    </div>
+
+    <h3 class="mt-4 mb-2">Карточки с контентом</h3>
+    <div class="grid grid-2">
+      <div class="card card-hover">
+        <div class="card-header">
+          <span class="badge badge-success">Лучшее решение</span>
+          <h3 class="card-title mt-2">Быстрая разработка</h3>
+        </div>
+        <div class="card-body">
+          Используйте готовые компоненты и быстро прототипируйте свои идеи без траты времени на базовую верстку.
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-sm btn-primary">Узнать</button>
+          <button class="btn btn-sm btn-ghost">Подробнее</button>
+        </div>
+      </div>
+
+      <div class="card card-hover">
+        <div class="card-header">
+          <span class="badge badge-accent">Premium</span>
+          <h3 class="card-title mt-2">Премиальный стиль</h3>
+        </div>
+        <div class="card-body">
+          Минималистичный дизайн в стиле Apple. Каждый элемент создан с любовью и вниманием к деталям.
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-sm btn-accent">Выбрать</button>
+          <button class="btn btn-sm btn-ghost">Подробнее</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt-4 mb-2">Оповещения и состояния</h3>
+    <div class="alert alert-success">
+      <span>✓</span>
+      <span>Отлично! Ваш проект использует все возможности ImbaUI.</span>
+    </div>
+    <div class="alert alert-warning">
+      <span>!</span>
+      <span>Подсказка: используйте темные режим для удобного чтения по ночам.</span>
+    </div>
+    <div class="alert alert-info">
+      <span>i</span>
+      <span>ImbaUI полностью бесплатен и открыт для сообщества.</span>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="container mb-4">
+    <h2 class="text-center">Планы и цены</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <div class="card-header">
+          <h4>Бесплатный</h4>
+          <div style="font-size: 2rem; font-weight: 700; margin-top: 0.5rem; color: var(--imba-primary);">$0</div>
+        </div>
+        <div class="card-body">
+          <ul style="list-style: none;">
+            <li>✓ Все базовые компоненты</li>
+            <li>✓ Светлая и темная тема</li>
+            <li>✓ Документация</li>
+            <li>✗ Приоритетная поддержка</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-primary" style="width: 100%;">Начать</button>
+        </div>
+      </div>
+
+      <div class="card card-hover" style="border: 2px solid var(--imba-accent);">
+        <div class="card-header">
+          <span class="badge badge-accent">Популярно</span>
+          <h4>Pro</h4>
+          <div style="font-size: 2rem; font-weight: 700; margin-top: 0.5rem; color: var(--imba-accent);">$99</div>
+        </div>
+        <div class="card-body">
+          <ul style="list-style: none;">
+            <li>✓ Все базовые компоненты</li>
+            <li>✓ Расширенные компоненты</li>
+            <li>✓ Полная документация</li>
+            <li>✓ Email поддержка</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-accent" style="width: 100%;">Выбрать Pro</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h4>Enterprise</h4>
+          <div style="font-size: 2rem; font-weight: 700; margin-top: 0.5rem; color: var(--imba-secondary);">Контакт</div>
+        </div>
+        <div class="card-body">
+          <ul style="list-style: none;">
+            <li>✓ Все возможности Pro</li>
+            <li>✓ Кастомизация</li>
+            <li>✓ Приоритетная поддержка</li>
+            <li>✓ Полный исходный код</li>
+          </ul>
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-outline" style="width: 100%;">Написать</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container mb-4">
+    <h2>Остались вопросы?</h2>
+    <div class="grid grid-2">
+      <div>
+        <h3>Напишите нам</h3>
+        <p>Мы всегда рады помочь. Свяжитесь с нами по электронной почте или через форму обратной связи.</p>
+        <p><strong>Email:</strong> hello@imbaui.com</p>
+      </div>
+      <form>
+        <div class="form-group">
+          <input type="text" placeholder="Ваше имя" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Ваш email" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Ваше сообщение..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>ImbaUI</h3>
+          <p>Premium UI Framework для создания красивых веб-сайтов и приложений.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Ссылки</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="components.html">Компоненты</a></li>
+            <li><a href="demo.html">Демонстрация</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Сообщество</h3>
+          <ul>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Discord</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ImbaUI. Создано с любовью.</p>
+        <div>
+          <a href="index.html" class="btn btn-ghost btn-sm">На главную</a>
+          <a href="components.html" class="btn btn-ghost btn-sm">Компоненты</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="imba.js"></script>
+</body>
+</html>
